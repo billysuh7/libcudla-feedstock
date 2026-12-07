@@ -1,5 +1,5 @@
 {% set name = "libcudla" %}
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set libversion = "1.0.0" %}
 {% set abiversion = libversion.split('.')[0] %}
 {% set cuda_version = "13.5" %}
@@ -11,8 +11,8 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "7f3206b8db09d8692866cc444eecbb49a8fe970ef94bf0b30f749625403a6588" %}  # [aarch64]
-{% set sha256 = "92e36696406562635e24a079822cf3b0c559932622e743a5bb4ecf073fae6a24" %}  # [win and arm64]
+{% set sha256 = "d10513832b05a686e949ebccabab9f0f5082668cd1cd7f0619732a2862d402c4" %}  # [aarch64]
+{% set sha256 = "1c35696e49156463b0e68aea5963d9391835fde957af124c567fab16104ced8e" %}  # [win and arm64]
 
 package:
   name: {{ name }}-split
